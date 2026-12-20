@@ -1,9 +1,7 @@
 
-# Invocify
+# Invocify – Inventory and Billing Management System
 
-**Inventory and Billing Management System**
-
-Invocify is a Python-based inventory and billing management system integrated with MySQL.
+A Python-based inventory and billing management application integrated with MySQL, designed to simplify product management, customer records, sales transactions, and inventory tracking.
 
 ## Features
 
@@ -11,9 +9,9 @@ Invocify is a Python-based inventory and billing management system integrated wi
 - Add and view products
 - Customer management
 - Inventory and stock tracking
-- GST calculation
-- Discount coupons
-- Invoice generation
+- GST calculations
+- Discount coupon functionality
+- Automated invoice generation
 - Sales reports
 - Low-stock alerts
 
@@ -24,11 +22,6 @@ Invocify is a Python-based inventory and billing management system integrated wi
 - MySQL Connector
 - Decimal Module
 
-## Default Login
-
-- Username: admin
-- Password: admin123
-
 ## Installation
 
 Install the required dependency:
@@ -37,7 +30,11 @@ Install the required dependency:
 pip install mysql-connector-python
 ```
 
-Configure your MySQL database credentials before running the program.
+## Configuration
+
+Configure your MySQL database credentials before running the application.
+
+The application automatically creates the required database and tables if they do not exist.
 
 ## Run the Project
 
@@ -45,6 +42,19 @@ Configure your MySQL database credentials before running the program.
 python main.py
 ```
 
+## Project Structure
+
+```text
+Invocify/
+│
+├── main.py
+└── README.md
+```
+
+## Security
+
+Configure your own database credentials and administrator password before running the application. Avoid publishing sensitive credentials in the repository.
+
 ## Author
 
-Invocify - Inventory and Billing Management System
+Deepak Kumar
